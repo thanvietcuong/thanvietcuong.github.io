@@ -5,6 +5,7 @@ permalink: /news/
 author_profile: true
 ---
 
+- **[Dec 2026]** Our paper on tree covers of planar and minor-free graphs, ["Three Trees Suffice for a Constant Stretch in Minor-Free Graphs"](https://arxiv.org/pdf/2608.13508), is now available on arXiv. We prove that three trees suffice for constant-stretch covers of graphs excluding any fixed minor, and that three are necessary in the worst case even for planar graphs.
 - **[Oct 2026]** Our paper ["Improved Euclidean Shallow Light Trees"](https://arxiv.org/pdf/2608.03951) got accepted to SODA 2027.
 - **[Feb 2026]** Three papers: ["Approximating Euclidean Shallow-Light Trees"](https://arxiv.org/pdf/2512.10797), ["Tree-Like Shortcuttings of Trees"](https://arxiv.org/pdf/2510.14918), and Optimal Bounds for Spanners and Tree Covers in Doubling Metrics (partially on [Arxiv](https://arxiv.org/pdf/2508.11555)) got accepted to SoCG26.
 - **[October 2025]** Our paper ["Approximate Light Spanners in Planar Graphs"](https://arxiv.org/pdf/2505.24825) got accepted to SODA 2026.
